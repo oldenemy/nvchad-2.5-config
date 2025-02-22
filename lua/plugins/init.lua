@@ -2,7 +2,9 @@ return {
   {
     "stevearc/conform.nvim",
     event = "BufWritePre",
-    opts = require "configs.conform",
+    config = function()
+      require "configs.conform"
+    end,
   },
   {
     "neovim/nvim-lspconfig",
@@ -27,6 +29,17 @@ return {
     opts = {},
   },
   {
+    "williamboman/mason.nvim",
+    opts = {
+      ensure_installed = {
+        "lua-language-server",
+        "prettier",
+        "eslint-lsp",
+        "typescript-language-server"
+      }
+    }
+  },
+  {
     "nvim-treesitter/nvim-treesitter",
     opts = {
       ensure_installed = {
@@ -39,6 +52,20 @@ return {
         "javascript",
       },
     },
+  },
+  {
+    "mfussenegger/nvim-lint",
+    event = "VeryLazy",
+    config = function()
+      require "configs.lint"
+    end,
+  },
+  {
+    "windwp/nvim-ts-autotag",
+    event = "VeryLazy",
+    config = function()
+      require("nvim-ts-autotag").setup()
+    end,
   },
   {
     "seblj/roslyn.nvim",

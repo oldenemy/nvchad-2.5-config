@@ -1,20 +1,20 @@
--- This file needs to have same structure as nvconfig.lua 
+-- This file needs to have same structure as nvconfig.lua
 -- https://github.com/NvChad/ui/blob/v3.0/lua/nvconfig.lua
--- Please read that file to know all available options :( 
+-- Please read that file to know all available options :(
 
 ---@type ChadrcConfig
 local M = {}
 
 M.base46 = {
-	hl_override = {
-		Comment = { italic = true },
-		["@comment"] = { italic = true },
-	},
-	theme = "kanagawa",
+  hl_override = {
+    Comment = { italic = true },
+    ["@comment"] = { italic = true },
+  },
+  theme = "kanagawa",
   transparency = true,
 }
 
-M.nvdash = { 
+M.nvdash = {
   load_on_startup = true,
   header = {
     "██╗███╗░░░███╗░█████╗░░██████╗░███████╗███╗░░██╗░█████╗░██████╗░██╗░░░░░███████╗",
@@ -29,10 +29,7 @@ M.nvdash = {
 M.ui = {
   statusline = {
     theme = "vscode_colored"
-  }
-}
-
-M.ui = {
+  },
   tabufline = {
     lazyload = false
   }
